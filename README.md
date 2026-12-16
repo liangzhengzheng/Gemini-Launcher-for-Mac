@@ -1,16 +1,18 @@
 <p align="center"><img src="Docs/Assets/Icon.png" width="120" alt="A white four-point star and cat outline on a pink and lavender tile"></p>
 <h1 align="center">Gemini Launcher for Mac</h1>
-<p align="center">Launch the official Gemini Mac app through an existing local proxy.</p>
+<p align="center">Use your local proxy with Gemini for Mac without enabling TUN or writing forwarding rules.</p>
 <p align="center"><strong>v1.0 Beta</strong> · Apple Silicon · macOS 15+ · <a href="LICENSE">MIT</a></p>
 <p align="center"><a href="README.zh-CN.md"><strong>简体中文</strong></a> · <a href="Docs/COMPATIBILITY.md">Compatibility</a> · <a href="Docs/TROUBLESHOOTING.md">Troubleshooting</a> · <a href="Docs/PRIVACY.md">Privacy</a></p>
 
-If your browser reaches Google through a proxy but the Gemini desktop app times out during sign-in or loading, this small launcher may help. It checks the routes macOS selects for representative Google services, tests the local proxy, and passes temporary settings to a new Gemini process. It exits after handoff.
+## Why use Gemini Launcher?
 
-- **No background service.** No admin access, certificate installation, TUN requirement or edits to the official app.
-- **Automatic discovery.** Change proxy clients or ports without recompiling. The next cold launch reads the current system settings.
-- **Session preservation.** Opening the launcher while Gemini is running activates the existing instance. It never force-quits Gemini.
+If Google works in your browser but the Gemini Mac app stalls at sign-in or while loading models, Gemini Launcher can help the app use your existing local proxy.
 
-> **Beta limitation** — Enable the macOS system proxy first. Manual mode currently requires the same first-choice endpoint for all three candidate hosts. The launcher does not provide a proxy or guarantee the route of every Gemini request.
+- **Proxy settings just for Gemini.** The launcher checks connectivity to services used for OAuth sign-in and model access, then passes the proxy address and port to the new Gemini process. It leaves macOS network settings and other apps alone. You don’t need to enable TUN or write complex forwarding rules just for Gemini.
+- **Lightweight, with no background service.** The launcher exits once Gemini starts. It leaves no helper running and does no background polling.
+- **Automatic port detection.** On first launch, keep **自动** (Automatic) and click **保存并启动** (Save and Launch). After that, just open the launcher. If you switch proxy clients or change ports, it reads the current system proxy settings the next time it starts Gemini.
+
+> **Beta requirements** — Enable the macOS system proxy first. All three service checks must resolve to the same preferred local proxy, and a manual port must match it. Settings apply to the Gemini process as a whole. The launcher cannot guarantee which route each request takes.
 
 <p align="center">
   <img src="Docs/Assets/Setup.png" width="46%" alt="Initial setup with automatic system proxy discovery">
@@ -25,6 +27,8 @@ If your browser reaches Google through a proxy but the Gemini desktop app times 
 | Mac | Apple Silicon and macOS 15 or later. No Intel build |
 | Gemini | Install [Google’s official Gemini for Mac](https://support.google.com/gemini/answer/17011627?hl=en) separately and use an eligible account |
 | Proxy | Enable the system proxy with a trusted, unauthenticated local HTTP CONNECT or mixed port. Use IPv4 loopback or localhost, which resolves to 127.0.0.1 here |
+
+The launcher does not provide a proxy. It requires no administrator access, certificate installation or changes to the official Gemini app.
 
 SOCKS-only, PAC, IPv6 listeners, remote proxies and split routing across different endpoints are outside this beta. See the [compatibility notes](Docs/COMPATIBILITY.md).
 
@@ -60,7 +64,7 @@ Finder reveals `dist/Gemini Launcher.app`. Copy it into Applications. It runs in
 | First launch | Keep **自动** (Automatic), check the endpoint and optionally click **测试连接** (Test). Click **保存并启动** (Save and Launch). Testing or cancelling alone leaves setup pending. |
 | Daily use | Open the launcher from Finder or the Dock. A slow check shows progress. The original Gemini icon and login items can bypass the launcher. |
 | Change settings | Hold Option while opening the launcher, or open it twice within four seconds. **手动** (Manual) allows testing a different endpoint. Saving requires agreement with the system route. **恢复自动** returns the draft to automatic mode. |
-| Gemini is running | **保存设置** saves without restarting Gemini. Save your work, quit Gemini with ⌘Q, and use the launcher again to apply the new settings. |
+| Gemini is running | Opening the launcher normally brings Gemini to the front without restarting it. After clicking **保存设置**, save your work, quit Gemini with ⌘Q and use the launcher again to apply the changes. |
 
 ## Diagnostics
 
