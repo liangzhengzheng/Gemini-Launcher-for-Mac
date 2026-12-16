@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleName</key><string>Gemini Launcher</string>
+    <key>CFBundleExecutable</key><string>GeminiLauncher</string>
+    <key>CFBundleIdentifier</key><string>org.geminilauncher.mac</string>
+    <key>CFBundlePackageType</key><string>APPL</string>
+    <key>CFBundleIconFile</key><string>Launcher.icns</string>
+    <key>CFBundleShortVersionString</key><string>1.0.0</string>
+    <key>CFBundleVersion</key><string>6</string>
+    <key>LauncherRelease</key><string>v1.0 Beta</string>
+    <key>NSHumanReadableCopyright</key><string>Copyright © 2026 Gemini Launcher for Mac contributors. MIT License.</string>
+    <key>LSMinimumSystemVersion</key><string>15.0</string>
+    <key>LSUIElement</key><true/>
+    <key>NSHighResolutionCapable</key><true/>
+</dict>
+</plist>
