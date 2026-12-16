@@ -1,7 +1,8 @@
 <p align="center"><img src="Docs/Assets/Icon.png" width="120" alt="A white four-point star and cat outline on a pink and lavender tile"></p>
 <h1 align="center">Gemini Launcher for Mac</h1>
+<h3 align="center"><a href="https://github.com/liangzhengzheng/Gemini-Launcher-for-Mac/releases/tag/v1.0-beta">⬇️ Download for Mac · v1.0 Beta</a></h3>
 <p align="center">A simple Gemini launcher for beginners. Turn on your system proxy and open the launcher.</p>
-<p align="center"><strong>v1.0 Beta</strong> · Apple Silicon · macOS 15+ · <a href="LICENSE">MIT</a></p>
+<p align="center">Apple Silicon · macOS 15+ · <a href="LICENSE">MIT</a></p>
 <p align="center"><a href="README.zh-CN.md"><strong>简体中文</strong></a> · <a href="Docs/COMPATIBILITY.md">Compatibility</a> · <a href="Docs/TROUBLESHOOTING.md">Troubleshooting</a> · <a href="Docs/PRIVACY.md">Privacy</a></p>
 
 ## Quick start
@@ -43,7 +44,7 @@ SOCKS-only, PAC, IPv6 listeners, remote proxies and split routing across differe
 
 ### From a DMG
 
-1. Look for the `v1.0-beta` pre-release under **Releases**. Download the DMG and its matching checksum file. If binaries are unavailable, build from source below.
+1. Open the [v1.0 Beta release page](https://github.com/liangzhengzheng/Gemini-Launcher-for-Mac/releases/tag/v1.0-beta) and download the `.dmg` installer and its matching `.dmg.sha256` file under **Assets**.
 2. In the download directory, verify the checksum and confirm the result is `OK`.
 
    ```sh

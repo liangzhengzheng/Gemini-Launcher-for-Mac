@@ -1,7 +1,8 @@
 <p align="center"><img src="Docs/Assets/Icon.png" width="120" alt="粉紫色四角星与猫头图标"></p>
 <h1 align="center">Gemini Launcher for Mac</h1>
+<h3 align="center"><a href="https://github.com/liangzhengzheng/Gemini-Launcher-for-Mac/releases/tag/v1.0-beta">⬇️ 下载 Mac 版 · v1.0 Beta</a></h3>
 <p align="center">一款为新手设计的简易 Gemini 启动器。开启系统代理，打开启动器，就能用。</p>
-<p align="center"><strong>v1.0 Beta</strong> · Apple Silicon · macOS 15+ · <a href="LICENSE">MIT</a></p>
+<p align="center">Apple Silicon · macOS 15+ · <a href="LICENSE">MIT</a></p>
 <p align="center"><a href="README.md">English</a> · <a href="Docs/COMPATIBILITY.md">兼容性</a> · <a href="Docs/TROUBLESHOOTING.md">故障排查</a> · <a href="Docs/PRIVACY.md">隐私</a></p>
 
 ## 新手快速上手
@@ -43,7 +44,7 @@
 
 ### 使用 DMG，无需编译
 
-1. 从项目的 **Releases** 中选择标记为 `v1.0-beta` 的预发布版，下载下列两个附件。若未提供二进制附件，使用下方源码构建方式。
+1. 打开 [v1.0 Beta 发布页](https://github.com/liangzhengzheng/Gemini-Launcher-for-Mac/releases/tag/v1.0-beta)，在 **Assets** 下下载 `.dmg` 安装包和对应的 `.dmg.sha256` 校验文件。
 2. 在两个文件所在的目录执行校验命令，确认结果为 `OK`。
 
    ```sh
