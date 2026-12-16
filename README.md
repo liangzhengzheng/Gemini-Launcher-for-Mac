@@ -1,18 +1,23 @@
 <p align="center"><img src="Docs/Assets/Icon.png" width="120" alt="A white four-point star and cat outline on a pink and lavender tile"></p>
 <h1 align="center">Gemini Launcher for Mac</h1>
-<p align="center">Use your local proxy with Gemini for Mac without enabling TUN or writing forwarding rules.</p>
+<p align="center">A simple Gemini launcher for beginners. Turn on your system proxy and open the launcher.</p>
 <p align="center"><strong>v1.0 Beta</strong> · Apple Silicon · macOS 15+ · <a href="LICENSE">MIT</a></p>
 <p align="center"><a href="README.zh-CN.md"><strong>简体中文</strong></a> · <a href="Docs/COMPATIBILITY.md">Compatibility</a> · <a href="Docs/TROUBLESHOOTING.md">Troubleshooting</a> · <a href="Docs/PRIVACY.md">Privacy</a></p>
 
-## Why use Gemini Launcher?
+## Quick start
 
-If Google works in your browser but the Gemini Mac app stalls at sign-in or while loading models, Gemini Launcher can help the app use your existing local proxy.
+Once you’ve installed the official Gemini Mac app and [Gemini Launcher](#install), it takes two steps.
+
+1. Turn on **System Proxy** in your usual proxy app. You can leave TUN off.
+2. Open **Gemini Launcher**. The first time, keep **自动** (Automatic) selected and click **保存并启动** (Save and Launch). After that, just click the launcher icon while your system proxy is on.
+
+## Why use Gemini Launcher?
 
 - **Proxy settings just for Gemini.** The launcher checks connectivity to services used for OAuth sign-in and model access, then passes the proxy address and port to the new Gemini process. It leaves macOS network settings and other apps alone. You don’t need to enable TUN or write complex forwarding rules just for Gemini.
 - **Lightweight, with no background service.** The launcher exits once Gemini starts. It leaves no helper running and does no background polling.
-- **Automatic port detection.** On first launch, keep **自动** (Automatic) and click **保存并启动** (Save and Launch). After that, just open the launcher. If you switch proxy clients or change ports, it reads the current system proxy settings the next time it starts Gemini.
+- **Automatic port detection.** If you switch proxy apps or change ports, the launcher picks up the new settings the next time it starts Gemini. No need to look up a port number.
 
-> **Beta requirements** — Enable the macOS system proxy first. All three service checks must resolve to the same preferred local proxy, and a manual port must match it. Settings apply to the Gemini process as a whole. The launcher cannot guarantee which route each request takes.
+> **In development** — We’re building a unified launcher to manage proxy routing for Antigravity and other AI clients in one place. This release supports Gemini only.
 
 <p align="center">
   <img src="Docs/Assets/Setup.png" width="46%" alt="Initial setup with automatic system proxy discovery">
@@ -31,6 +36,8 @@ If Google works in your browser but the Gemini Mac app stalls at sign-in or whil
 The launcher does not provide a proxy. It requires no administrator access, certificate installation or changes to the official Gemini app.
 
 SOCKS-only, PAC, IPv6 listeners, remote proxies and split routing across different endpoints are outside this beta. See the [compatibility notes](Docs/COMPATIBILITY.md).
+
+> **Beta requirements** — Enable the macOS system proxy first. All three service checks must resolve to the same preferred local proxy, and a manual port must match it. Settings apply to the Gemini process as a whole. The launcher cannot guarantee which route each request takes.
 
 ## Install
 

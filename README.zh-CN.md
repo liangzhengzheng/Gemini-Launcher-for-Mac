@@ -1,18 +1,23 @@
 <p align="center"><img src="Docs/Assets/Icon.png" width="120" alt="粉紫色四角星与猫头图标"></p>
 <h1 align="center">Gemini Launcher for Mac</h1>
-<p align="center">让 Gemini Mac 客户端用上本机代理，无需专门开启 TUN 或编写转发规则。</p>
+<p align="center">一款为新手设计的简易 Gemini 启动器。开启系统代理，打开启动器，就能用。</p>
 <p align="center"><strong>v1.0 Beta</strong> · Apple Silicon · macOS 15+ · <a href="LICENSE">MIT</a></p>
 <p align="center"><a href="README.md">English</a> · <a href="Docs/COMPATIBILITY.md">兼容性</a> · <a href="Docs/TROUBLESHOOTING.md">故障排查</a> · <a href="Docs/PRIVACY.md">隐私</a></p>
 
-## 为什么用 Gemini Launcher？
+## 新手快速上手
 
-浏览器能访问 Google，Gemini Mac 客户端却卡在登录或加载模型这一步？Gemini Launcher 可以帮客户端用上你已有的本机代理。
+装好官方 Gemini Mac 客户端和 [Gemini Launcher](#安装) 后，只需两步。
+
+1. 在你平时使用的代理软件里打开 **系统代理**，无需开启 TUN。
+2. 打开 **Gemini Launcher**。首次使用时保留「自动」，点击「保存并启动」。以后只要系统代理开着，直接点启动器图标即可。
+
+## 为什么用 Gemini Launcher？
 
 - **只为 Gemini 设置代理，无需额外开启 TUN**。启动器会检查 OAuth 身份验证和模型访问相关服务的连通性，再把代理地址和端口传给新启动的 Gemini。无需专门为 Gemini 编写复杂的转发规则，也不会改动系统或其他应用的网络设置。
 - **轻量，不在后台常驻**。Gemini 启动后，启动器随即退出，不再占用 CPU 或内存。
-- **自动识别端口，即插即用**。首次打开时保留「自动」，点击「保存并启动」。之后直接打开启动器即可。换了代理客户端或端口，下次启动 Gemini 时会自动读取最新的系统代理配置，无需手动查找或填写端口。
+- **自动识别端口，即插即用**。换了代理软件或端口，启动器下次启动 Gemini 时会自动读取最新设置，不用自己查端口号。
 
-> **测试版使用前提**　请先开启 macOS 系统代理。三个检测目标的首选本机代理入口必须一致，手动设置也需与该入口匹配。代理参数对 Gemini 进程生效，启动器无法保证每个请求的实际出口。
+> **正在研发中**　我们正在开发一款统一启动器，让你在一个地方管理 Antigravity 和其他 AI 客户端的代理路由。当前版本仅支持 Gemini。
 
 <p align="center">
   <img src="Docs/Assets/Setup.png" width="46%" alt="首次设置，自动读取系统代理">
@@ -31,6 +36,8 @@
 启动器不提供代理服务。使用时无需管理员权限，也不用安装证书或修改官方 Gemini 客户端。
 
 纯 SOCKS5、PAC、IPv6 代理入口、远程代理和多入口分流暂不支持。无需特定品牌的代理软件。详见[验证范围](Docs/COMPATIBILITY.md)。
+
+> **测试版使用前提**　请先开启 macOS 系统代理。三个检测目标的首选本机代理入口必须一致，手动设置也需与该入口匹配。代理参数对 Gemini 进程生效，启动器无法保证每个请求的实际出口。
 
 ## 安装
 
